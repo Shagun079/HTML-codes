@@ -1,0 +1,30 @@
+span{
+    color:brown;
+}
+#pets{
+    display:flex;
+    justify-content:space-evenly;
+}
+img{
+    height:250px;
+    width:250px;
+    border-radius:23%;
+}
+.card{
+    height:700px;
+    width:250px;
+    border:2px solid green;
+    background-color:antiquewhite;
+    border-radius:15%;
+    padding:15px;
+    margin:10px;
+    transition: 4s;
+    
+}
+h3{
+    text-decoration:underline brown;
+    color:black;
+}
+.card:hover{
+    box-shadow: 2px 2px 2px  green;
+}

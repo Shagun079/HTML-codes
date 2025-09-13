@@ -1,0 +1,65 @@
+.box{
+    height:100px;
+    width:300px;
+    background-color: #d2a8fa;
+    animation-name: widthAnimate;
+    
+    animation-duration: 2s;
+    animation-timing-function:ease-in ;
+    transition-delay:0;
+    animation-iteration-count:3;
+    animation-direction:alternate;
+}
+@keyframes fontAnimation{
+    from{font-size:2px;}
+to{
+    font-size:40px;
+}
+}
+@keyframes colorAnimation{
+    from{background-color:rgb(210, 168, 250);
+    } to{
+        background-color:rgb(28, 28, 158);
+    }
+}
+@keyframes widthAnimate{
+    from{
+        width:10px;
+        background-color:rgb(210, 168, 250);
+        font-size:2px;
+        border-radius:2px;
+    }to{
+        width:600px;
+        background-color:rgb(28, 28, 158);
+        font-size:40px;
+        border-radius:30px;
+    
+    }
+}
+.media{
+    background-color:yellow;
+    border:2px solid black;
+}
+ @media ( min-width:700px){
+    .media{
+        background-color:red;
+        color:white;
+    }
+}
+@media(max-width:200px){
+
+.media{
+    background-color:pink;
+    color:black;
+}
+}
+@media (min-width:250px) and (max-width:350px){
+   .media{
+    color:magenta;
+    background-color:white;
+   } 
+} 
+@media(orientation:landscape){
+   .media{
+    background-color:grey;
+}}

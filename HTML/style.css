@@ -1,0 +1,34 @@
+h1{
+    color:#1b74e4;
+}
+.upvote{
+    background-color: green;
+    color:aliceblue;
+}
+*{
+   font-family: 'Courier New';
+}
+.class1{
+    color:white;
+    background-color: black;
+}
+.class2{
+    background-color:aqua;
+}
+p+h3{
+    text-decoration: grey underline;
+    color:red;
+}
+.upvote+button{
+    background-color: aqua;
+}
+input[type="text"]{
+    color:red;
+}
+input[type="password"]{
+   
+    color:green;
+}
+h1::first-letter{
+    color:blueviolet;
+}

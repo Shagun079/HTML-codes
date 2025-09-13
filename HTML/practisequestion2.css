@@ -1,0 +1,36 @@
+#div1{
+    height:100vh;
+    border: 1px solid green;
+    background-color:brown;
+    display:grid;
+    grid-template-rows: repeat(12,1fr);
+    grid-template-columns: repeat(12,1fr);
+    grid-gap:10px;
+}
+#div1 div{
+    background-color:pink;
+    font-size:1.5rem;
+}
+#div2{
+    grid-column:1/span 12;
+}
+#div3{
+    grid-column:1/span 3;
+    grid-row:2/span 10;
+}
+#div4{
+    grid-column: 4/span 6;
+
+}
+#div6{
+    grid-column:10/span 3;
+    grid-row:2/span 10;
+}
+
+#div5{
+    grid-column:4/span 6;
+    grid-row:3/span 9;
+}
+#div7{
+    grid-column:1/span 12;
+}
